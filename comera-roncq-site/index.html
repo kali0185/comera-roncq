@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COMERA Cuisines Roncq</title>
+<meta name="description" content="Magasin COMERA Cuisines à Roncq : conception de cuisines sur-mesure, conseils personnalisés. Prenez rendez-vous en showroom.">
+<meta property="og:title" content="COMERA Cuisines Roncq – Cuisines sur-mesure">
+<meta property="og:description" content="Showroom de cuisines sur-mesure à Roncq. Prenez rendez-vous avec nos concepteurs.">
+<meta property="og:image" content="img/salon-cuisine.jpg">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"COMERA Cuisines Roncq",
+"description":"Magasin de cuisines sur-mesure à Roncq : conception, conseils et accompagnement de projet.",
+"telephone":"+33328459947","image":"img/salon-cuisine.jpg",
+"address":{"@type":"PostalAddress","streetAddress":"4 rue Pierre Antoine Delahousse","postalCode":"59223","addressLocality":"Roncq","addressCountry":"FR"},
+"areaServed":["Roncq","Bondues","Halluin","Tourcoing","Métropole lilloise"],
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:30","closes":"12:30"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"14:00","closes":"19:00"}],
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","bestRating":"5","reviewCount":"30"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: chaleureux, sûr de lui, artisan du sur-mesure — peu de mots, beaucoup de lumière.
+   IDEA: la vitrine du showroom — on entre par la photo, on ressort avec un rendez-vous.
+   PICTURE: grande cuisine éclairée en plein écran, carte d'accueil posée dessus.
+   COLOUR+TYPE: vert profond COMERA, vert pomme d'accent, blanc ; Montserrat titres, Figtree texte.
+   LAYOUT: héros plein cadre, bandes pleine largeur, formulaire en une colonne calme. */
+:root{color-scheme:light dark;
+--green:#0d3b2f;--green2:#14503f;--lime:#93c13e;--lime-ink:#5d8a1c;
+--bg:light-dark(#ffffff,#0a1f19);--soft:light-dark(#f3f6f1,#10291f);--ink:light-dark(#14231d,#eaf1ec);
+--mute:light-dark(#53625b,#a9bab1);--line:light-dark(#dfe6e1,#22443a);--card:light-dark(#ffffff,#123227)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:700}
+h3{font-size:19px;font-weight:600}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--green);color:#fff}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:baseline;gap:8px;text-decoration:none;margin-right:auto}
+.brand b{font:700 21px/1 Montserrat,sans-serif;color:var(--lime);letter-spacing:.02em}
+.brand span{font:600 13px/1 Montserrat,sans-serif;color:#fff;opacity:.85}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap}
+.nav nav a{text-decoration:none;font-weight:500;font-size:15px;opacity:.9}
+.nav nav a:hover{opacity:1;color:var(--lime)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;border:0;
+background:var(--lime);color:#0b2a20;font:600 15.5px Montserrat,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{background:#a6d24f;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+
+/* hero */
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;color:#fff;background:var(--green)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,30,23,0) 35%,rgba(8,30,23,.55) 70%,rgba(8,30,23,.85))}
+.hero .wrap{position:relative;z-index:1;width:100%;padding:0 max(5vw,16px) clamp(32px,5vw,64px)}
+.hero h1{font-size:clamp(36px,5.4vw,64px);font-weight:700;max-width:16ch}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:52ch;margin:16px 0 26px;opacity:.95}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:30px;font-size:15px}
+.facts span{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.facts svg{width:18px;height:18px;flex:none;color:var(--lime)}
+
+/* magasin */
+.split{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.split img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.pillar{background:var(--soft);border-radius:16px;padding:22px}
+.pillar svg{width:30px;height:30px;color:var(--lime-ink);margin-bottom:12px}
+:root[data-theme=dark] .pillar svg{color:var(--lime)}
+.pillar p{margin:8px 0 0;color:var(--mute);font-size:15.5px}
+
+/* galerie */
+.gal-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:26px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.arrows button:hover{border-color:var(--lime)}
+.gallery{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+.gallery figure{flex:0 0 min(78%,620px);margin:0;scroll-snap-align:start;position:relative}
+.gallery figure.tall{flex-basis:min(56%,340px)}
+.gallery img{width:100%;height:clamp(300px,46vw,460px);object-fit:cover;border-radius:16px}
+.gallery figcaption{margin-top:10px;font-size:14.5px;color:var(--mute)}
+
+/* équipe */
+.team{background:var(--green);color:#fff}
+.team .split img{aspect-ratio:auto;height:100%;max-height:420px}
+.team p{color:rgba(255,255,255,.85)}
+
+/* avis */
+.score{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:18px 0 34px}
+.score strong{font:700 clamp(44px,6vw,64px)/1 Montserrat,sans-serif}
+.stars{color:#f2b51d;font-size:24px;letter-spacing:2px}
+.score small{display:block;color:var(--mute);font-size:14.5px}
+.reviews{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.review{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.review q{font-size:17px;quotes:"« " " »"}
+.review footer{margin-top:auto;display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+.verified{color:var(--lime-ink);font-weight:600}
+:root[data-theme=dark] .verified{color:var(--lime)}
+
+/* rdv */
+.rdv{background:var(--soft)}
+.rdv .split{align-items:start}
+form{background:var(--card);border-radius:20px;padding:clamp(22px,3vw,36px);box-shadow:0 20px 50px -30px rgba(13,59,47,.45);display:grid;gap:16px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:14.5px}
+label i{color:#c0392b;font-style:normal}
+input,select,textarea{font:16px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:block;font-weight:500}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);cursor:pointer;white-space:nowrap}
+.chips input:checked+span{background:var(--green);border-color:var(--green);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--lime);outline-offset:2px}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+legend{font-weight:600;font-size:14.5px;margin-bottom:8px;padding:0}
+.consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--mute)}
+.consent input{width:20px;height:20px;min-height:0;margin-top:2px;flex:none;accent-color:var(--green)}
+.hp{position:absolute;left:-9999px}
+.msg{border-radius:12px;padding:14px 16px;font-size:15px;display:none}
+.msg.ok{display:block;background:#e6f3d6;color:#24400b}
+.msg.err{display:block;background:#fdecea;color:#7a1f15}
+.msg a{font-weight:600}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:18px}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start}
+.steps b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--green);color:var(--lime);font:700 16px Montserrat,sans-serif}
+.steps p{margin:4px 0 0;color:var(--mute);font-size:15.5px}
+
+/* accès */
+.access{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.access>div{background:var(--soft);border-radius:16px;padding:24px}
+.access p{margin:10px 0 0}
+.hours{width:100%;border-collapse:collapse;margin-top:10px;font-size:15.5px}
+.hours td{padding:5px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;white-space:nowrap}
+.hours tr.closed td:last-child{color:var(--mute)}
+.big{font:600 20px Montserrat,sans-serif;text-decoration:none;white-space:nowrap}
+
+footer.site{background:var(--green);color:rgba(255,255,255,.8);font-size:14px}
+footer.site .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer.site b{color:var(--lime)}
+
+@media(max-width:900px){.reviews{grid-template-columns:repeat(2,minmax(0,1fr))}.access{grid-template-columns:minmax(0,1fr)}.nav nav{display:none}}
+@media(max-width:760px){.split,.pillars{grid-template-columns:minmax(0,1fr)}.team .split img{max-height:none}}
+@media(max-width:600px){.reviews,.row{grid-template-columns:minmax(0,1fr)}.hero{min-height:82vh}.facts{gap:8px}.gallery figure,.gallery figure.tall{flex-basis:86%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="#top" aria-label="COMERA Cuisines Roncq, accueil"><b>COMERA</b><span>CUISINES · Roncq</span></a>
+    <nav aria-label="Navigation principale">
+      <a href="#magasin">Le magasin</a><a href="#inspirations">Inspirations</a><a href="#avis">Avis</a><a href="#acces">Accès</a>
+    </nav>
+    <a class="btn" href="#rendez-vous">Prendre rendez-vous</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img src="img/salon-cuisine.jpg" alt="Cuisine ouverte en chêne clair avec îlot en pierre, face à un salon lumineux">
+  <div class="wrap">
+    <h1>Votre cuisine sur-mesure se dessine à Roncq</h1>
+    <p>Un showroom, une équipe de concepteurs et un projet pensé avec vous, de la première idée au dernier détail.</p>
+    <div class="cta">
+      <a class="btn" href="#rendez-vous">Prendre rendez-vous</a>
+      <a class="btn ghost" href="tel:+33328459947">03 28 45 99 47</a>
+    </div>
+    <div class="facts">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>4 rue Pierre Antoine Delahousse, Roncq</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Du mardi au samedi</span>
+      <span><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.7-5.4 4.8 1.6 7.1L12 17.6 5.6 21.2l1.6-7.1L1.8 9.3 9 8.6Z"/></svg>4,9/5 · 30 avis vérifiés</span>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="magasin">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h2>Un showroom pour toucher, ouvrir, comparer</h2>
+        <p class="lead">Façades, plans de travail, poignées, rangements : en magasin, vous voyez et sentez les matières avant de choisir. Nos concepteurs vous accompagnent pour imaginer une cuisine qui vous ressemble, adaptée à votre pièce, à vos habitudes et à votre budget.</p>
+        <p class="lead">Nous recevons les projets de Roncq, Bondues, Halluin, Tourcoing et de tout le nord de la métropole lilloise.</p>
+      </div>
+      <img src="img/chene-clair.jpg" alt="Cuisine en U en chêne clair avec niche ouverte et plan de travail clair" style="aspect-ratio:4/4.4">
+    </div>
+    <div class="pillars">
+      <div class="pillar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg>
+        <h3>Sur-mesure</h3>
+        <p>Chaque cuisine est conçue pour votre espace : angles, sous-pentes, îlot ou cuisine ouverte.</p>
+      </div>
+      <div class="pillar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+        <h3>Un concepteur dédié</h3>
+        <p>Un interlocuteur unique qui suit votre projet, écoute vos envies et vous conseille franchement.</p>
+      </div>
+      <div class="pillar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>
+        <h3>Sur rendez-vous</h3>
+        <p>Un créneau rien que pour vous, et des rendez-vous possibles en dehors des horaires d'ouverture.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="inspirations" style="padding-top:0">
+  <div class="wrap">
+    <div class="gal-head">
+      <div><h2>Inspirations</h2><p class="lead" style="margin:10px 0 0">Bois chaleureux, teintes douces ou noir minéral : quelques ambiances pour démarrer la discussion.</p></div>
+      <div class="arrows"><button type="button" id="prev" aria-label="Photo précédente">←</button><button type="button" id="next" aria-label="Photo suivante">→</button></div>
+    </div>
+    <div class="gallery" id="gallery" tabindex="0" aria-label="Galerie de cuisines">
+      <figure><img src="img/ilot-ardoise.jpg" alt="Îlot central aux façades effet pierre ardoise et colonnes noires" loading="lazy"><figcaption>Îlot minéral et colonnes noir mat</figcaption></figure>
+      <figure><img src="img/sauge-chene.jpg" alt="Cuisine sous pente en chêne et vert d'eau avec table intégrée" loading="lazy"><figcaption>Sous les combles : chêne et vert d'eau</figcaption></figure>
+      <figure class="tall"><img src="img/chene-clair.jpg" alt="Cuisine en U en chêne clair" loading="lazy"><figcaption>Chêne clair et niches ouvertes</figcaption></figure>
+      <figure><img src="img/fours-ebene.jpg" alt="Mur de fours encastrés sur panneau bois sombre avec étagères éclairées" loading="lazy"><figcaption>Mur de cuisson et étagères lumineuses</figcaption></figure>
+      <figure><img src="img/salle-a-manger.jpg" alt="Coin repas avec table en marbre et buffet orange suspendu" loading="lazy"><figcaption>Coin repas et touche de couleur</figcaption></figure>
+      <figure><img src="img/salon-cuisine.jpg" alt="Cuisine ouverte sur salon avec îlot en pierre" loading="lazy"><figcaption>Cuisine ouverte sur le séjour</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band team">
+  <div class="wrap split">
+    <img src="img/equipe.jpg" alt="L'équipe du magasin COMERA Cuisines de Roncq dans le showroom" style="object-fit:cover;border-radius:18px">
+    <div>
+      <h2>Une équipe locale, à votre écoute</h2>
+      <p class="lead" style="color:rgba(255,255,255,.85)">Derrière le comptoir, pas de discours tout fait : on prend le temps de comprendre comment vous vivez votre cuisine, puis on dessine ensemble la bonne solution.</p>
+      <a class="btn" href="#rendez-vous" style="margin-top:10px">Rencontrer l'équipe</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="avis">
+  <div class="wrap">
+    <h2>Ce que disent nos clients</h2>
+    <div class="score">
+      <strong>4,9</strong>
+      <div><div class="stars" aria-label="4,9 étoiles sur 5">★★★★★</div><small>sur 5, à partir de 30 avis clients vérifiés (Trustville)</small></div>
+    </div>
+    <div class="reviews">
+      <article class="review"><q>Personnel gentil et surtout très professionnel</q><footer><span>M.</span><span class="verified">Avis vérifié</span></footer></article>
+      <article class="review"><q>Un accompagnement personnalisé</q><footer><span>A.</span><span class="verified">Avis vérifié</span></footer></article>
+      <article class="review"><q>Très bien reçu et très professionnel.</q><footer><span>K.</span><span class="verified">Avis vérifié</span></footer></article>
+      <article class="review"><q>Bon accueil et conseils</q><footer><span>L.</span><span class="verified">Avis vérifié</span></footer></article>
+    </div>
+  </div>
+</section>
+
+<section class="band rdv" id="rendez-vous">
+  <div class="wrap split">
+    <div>
+      <h2>Prenez rendez-vous en magasin</h2>
+      <p class="lead">Indiquez le jour et le créneau qui vous arrangent : nous vous rappelons pour confirmer.</p>
+      <ol class="steps">
+        <li><b>1</b><div><h3>Vous choisissez un créneau</h3><p>En deux minutes, via ce formulaire.</p></div></li>
+        <li><b>2</b><div><h3>Nous vous recontactons</h3><p>Pour confirmer le rendez-vous et parler de votre pièce.</p></div></li>
+        <li><b>3</b><div><h3>On dessine votre cuisine</h3><p>Apportez vos mesures, photos ou plans si vous en avez.</p></div></li>
+      </ol>
+    </div>
+
+    <form id="rdv-form" novalidate>
+      <div class="row">
+        <label>Prénom <i>*</i><input name="Prénom" id="f-prenom" autocomplete="given-name" required></label>
+        <label>Nom <i>*</i><input name="Nom" id="f-nom" autocomplete="family-name" required></label>
+      </div>
+      <div class="row">
+        <label>E-mail <i>*</i><input type="email" name="E-mail" id="f-email" autocomplete="email" required></label>
+        <label>Téléphone <i>*</i><input type="tel" name="Téléphone" id="f-tel" autocomplete="tel" required></label>
+      </div>
+      <fieldset>
+        <legend>Jour de préférence <i style="color:#c0392b;font-style:normal">*</i></legend>
+        <div class="chips">
+          <label><input type="radio" name="Jour" value="Mardi" required><span>Mardi</span></label>
+          <label><input type="radio" name="Jour" value="Mercredi"><span>Mercredi</span></label>
+          <label><input type="radio" name="Jour" value="Jeudi"><span>Jeudi</span></label>
+          <label><input type="radio" name="Jour" value="Vendredi"><span>Vendredi</span></label>
+          <label><input type="radio" name="Jour" value="Samedi"><span>Samedi</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Créneau de préférence <i style="color:#c0392b;font-style:normal">*</i></legend>
+        <div class="chips">
+          <label><input type="radio" name="Créneau" value="10h-12h" required><span>10h – 12h</span></label>
+          <label><input type="radio" name="Créneau" value="14h-16h"><span>14h – 16h</span></label>
+          <label><input type="radio" name="Créneau" value="16h-18h"><span>16h – 18h</span></label>
+        </div>
+      </fieldset>
+      <label>Votre projet <span style="font-weight:400;color:var(--mute)">(facultatif)</span>
+        <textarea name="Projet" id="f-projet" placeholder="Rénovation, construction, dimensions de la pièce, style recherché…"></textarea></label>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="consent"><input type="checkbox" id="f-rgpd" required> J'accepte que mes coordonnées soient utilisées pour être recontacté(e) au sujet de ma demande de rendez-vous.</label>
+      <label class="consent"><input type="checkbox" name="Infos commerciales" value="Oui"> J'accepte de recevoir des informations commerciales de la part de COMERA Cuisines Roncq.</label>
+      <button class="btn" type="submit" id="f-send" style="justify-self:start">Envoyer ma demande</button>
+      <div class="msg" id="f-msg" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<section class="band" id="acces">
+  <div class="wrap">
+    <h2>Venir au magasin</h2>
+    <div class="access">
+      <div>
+        <h3>Adresse</h3>
+        <p>4 rue Pierre Antoine Delahousse<br>59223 Roncq</p>
+        <p><a href="https://www.google.com/maps/search/?api=1&query=COMERA+Cuisines+Roncq">Ouvrir l'itinéraire ↗</a></p>
+      </div>
+      <div>
+        <h3>Horaires</h3>
+        <table class="hours">
+          <tr><td>Mardi – samedi</td><td>10h30 – 12h30 · 14h – 19h</td></tr>
+        </table>
+        <p style="font-size:14.5px;color:var(--mute)">Rendez-vous possibles en dehors de ces créneaux.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p><a class="big" href="tel:+33328459947">03 28 45 99 47</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site band" style="padding-block:28px">
+  <div class="wrap">
+    <span><b>COMERA</b> Cuisines Roncq · magasin indépendant franchisé</span>
+    <span>4 rue Pierre Antoine Delahousse, 59223 Roncq · 03 28 45 99 47</span>
+  </div>
+</footer>
+
+<script>
+{
+  const TO = 'a.messean@comera-roncq.fr';
+  const g = document.getElementById('gallery');
+  const step = d => g.scrollBy({left: d * (g.querySelector('figure').offsetWidth + 16), behavior: 'smooth'});
+  document.getElementById('prev').addEventListener('click', () => step(-1));
+  document.getElementById('next').addEventListener('click', () => step(1));
+  g.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+
+  const form = document.getElementById('rdv-form');
+  const msg = document.getElementById('f-msg');
+  const btn = document.getElementById('f-send');
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const show = (cls, html) => { msg.className = 'msg ' + cls; msg.innerHTML = html; };
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const fd = new FormData(form);
+    const missing = [];
+    for (const [id, label] of [['f-prenom','prénom'],['f-nom','nom'],['f-email','e-mail'],['f-tel','téléphone']])
+      if (!document.getElementById(id).value.trim()) missing.push(label);
+    if (!fd.get('Jour')) missing.push('jour');
+    if (!fd.get('Créneau')) missing.push('créneau');
+    const email = document.getElementById('f-email');
+    if (email.value && !email.checkValidity()) missing.push('e-mail valide');
+    if (!document.getElementById('f-rgpd').checked) missing.push('accord de recontact');
+    if (missing.length) { show('err', 'Merci de compléter : ' + esc(missing.join(', ')) + '.'); return; }
+    if (fd.get('_honey')) return;
+
+    const data = Object.fromEntries(fd.entries());
+    delete data._honey;
+    if (!data['Infos commerciales']) data['Infos commerciales'] = 'Non';
+    data._subject = 'Demande de RDV – ' + data['Prénom'] + ' ' + data['Nom'] + ' (' + data.Jour + ' ' + data['Créneau'] + ')';
+    data._template = 'table';
+    data._captcha = 'false';
+
+    btn.disabled = true; btn.textContent = 'Envoi en cours…';
+    try {
+      const r = await fetch('https://formsubmit.co/ajax/' + TO, {
+        method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}, body: JSON.stringify(data)
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || String(j.success) !== 'true') throw new Error('refused');
+      form.reset();
+      show('ok', 'Merci ' + esc(data['Prénom']) + ' ! Votre demande est bien envoyée. Nous vous recontactons rapidement pour confirmer votre rendez-vous.');
+    } catch (err) {
+      show('err', 'Votre demande n\'a pas pu être envoyée. Appelez-nous au <a href="tel:+33328459947">03 28 45 99 47</a>, nous fixerons le rendez-vous ensemble.');
+    } finally {
+      btn.disabled = false; btn.textContent = 'Envoyer ma demande';
+    }
+  });
+}
+</script>
+</body>
+</html>
